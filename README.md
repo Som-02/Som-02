@@ -1,5 +1,12 @@
 <div align="center">
 
+<!-- 🟢 Live Auto-Updating Contribution Box (GitHub Exact Style) -->
+<a href="https://github.com/Som-02">
+  <img src="./github-contributions.svg" alt="Somnath's GitHub Contributions" width="100%" />
+</a>
+
+<br /><br />
+
 # 👋 Hi, I'm Somnath Pal
 
 ### Full Stack Developer (MERN) | AI Agents | LangChain · LangGraph · RAG · Gemini API | Python | Java
