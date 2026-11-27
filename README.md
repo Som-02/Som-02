@@ -1,5 +1,10 @@
 <div align="center">
-  
+
+<!-- GitHub Contribution Chart (GitHub's Authentic Green) -->
+[![Somnath's GitHub Contributions](https://ghchart.rshah.org/Som-02)](https://github.com/Som-02)
+
+<br />
+
 # 👋 Hi, I'm Somnath Pal
 
 ### Full Stack Developer (MERN) | AI Agents | LangChain · LangGraph · RAG · Gemini API | Python | Java
@@ -13,7 +18,7 @@
 
 ---
 
-## 🧑‍💻 About Me
+## 🧑💻 About Me
 
 - 🎓 **MCA** Graduate from Chandigarh University (2026) | **B.Sc. Mathematics (Hons.)** from Calcutta University (2023)
 - 💼 Actively seeking **SDE Internships** and **Entry-Level Full Stack / AI roles**
