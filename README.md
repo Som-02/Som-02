@@ -16,8 +16,8 @@
 ## 🧑💻 About Me
 
 - 🎓 **MCA** Graduate from Chandigarh University (2026) | **B.Sc. Mathematics (Hons.)** from Calcutta University (2023)
-- 💼 Actively seeking **SDE Internships** and **Entry-Level Full Stack / AI roles**
-- 🔭 Currently building production **AI Agents** with **LangChain, LangGraph, RAG, FastAPI, and AWS EC2**
+- 💼 Working at Techylla org in Associate Engineer Role**
+- 🔭 Experienced in **AI Agents** with **LangChain, LangGraph, RAG, FastAPI, and AWS EC2**
 - 🤖 Shipped a live **AI Language Tutor** — real-time grammar correction, voice I/O, Gemini API, CI/CD on Vercel + Render
 - 🌱 Exploring **MCP (Model Context Protocol)**, **System Design**, and **cloud deployments**
 - 💬 Ask me about **React, Node.js, Express, MongoDB, LangChain, Gemini API, Python, Java**
