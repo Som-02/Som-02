@@ -1,0 +1,40 @@
+name: Update Contribution Graph
+
+on:
+  schedule:
+    - cron: '0 0 * * *' # Runs automatically every midnight UTC
+  workflow_dispatch:     # Allows manual 1-click trigger from GitHub Actions tab
+  push:
+    branches:
+      - main
+    paths:
+      - '.github/scripts/**'
+
+permissions:
+  contents: write
+
+jobs:
+  update-svg:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+
+      - name: Generate Contribution SVG
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USER_NAME: ${{ github.repository_owner }}
+        run: |
+          python .github/scripts/generate_contributions_svg.py github-contributions.svg
+
+      - name: Commit and Push Changes
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add github-contributions.svg
+          git diff --quiet && git diff --staged --quiet || (git commit -m "chore: auto-update contribution graph [skip ci]" && git push)
